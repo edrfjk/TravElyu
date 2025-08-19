@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV-Catalog</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <link rel="stylesheet" href="catalogstyle.css">
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <section id="header">
+    <a href="#"> <img src="media/logo.png" class="logo" alt=""> </a>
+
+    <div>
+        <ul id="navbar">
+            <li> <a href="index.html">Home</a></li>
+            <li> <a href="catalog.html">Catalog</a></li>
+            <li> <a class="active" href="book.html">Book</a></li>
+            <li> <a href="contactus.html">About Us</a></li>
+            
+            <!-- User Menu -->
+            <li class="user-menu">
+                <a href="#" id="userIcon"><i class="fad fa-user"></i></a>
+                <div class="dropdown" id="userDropdown">
+                    <a href="#" onclick="openInbox(); return false;">Inbox</a>
+                    <a href="logout.php">Log Out</a>
+                </div>
+            </li>
+        </ul>
+    </div>
+</section>
+
+    <!-- Inbox Pop-up -->
+    <div id="inboxOverlay" class="inbox-overlay"></div>
+
+    <div id="inboxPopup" class="inbox-popup">
+        <div id="inbox-content" class="inbox-content">
+            <div class="inbox-header">
+                <h3>Inbox</h3>
+                <span class="close-btn" onclick="closeInbox()">&times;</span>
+            </div>
+            <div class="messages">
+                <p><strong>TravELYU:</strong> No Messeges!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Catalog Banner -->
+    <section class="catalog-banner">
+        <img src="media/catbanner.jpg" alt="Banner Image">
+        <div class="overlay">
+            <h1>Explore ELYU</h1>
+        </div>
+    </section>
+
+    <!-- Catalog Grid -->
+    <section class="catalog">
+        <div class="catalog-section">
+            <h2>BEACHES</h2>
+            <div class="catalog-grid">
+                <div class="spots" onclick="openPopup('media/beachpop.jpg', 'San Juan Beach', 'A popular surf spot.', '₱1,500 - ₱3,000 (5-10 Pax)', ['media/beach1-1.jpg', 'media/beach1-2.jpg', 'media/beach1-3.jpg'])">
+                    <img src="media/beach1.jpg" alt="San Juan Beach">
+                    <p class="label">San Juan Beach</p>
+                </div>
+                <div class="spots" onclick="openPopup('media/beachpop2.jpg', 'Nalinac Beach', 'A peaceful hidden gem.', ' ₱1,000 - ₱2,500 (5-10 Pax)', ['media/beach2-1.jpg', 'media/beach2-2.jpg', 'media/beach2-3.jpg'])">
+                    <img src="media/beach2.jpg" alt="Nalinac Beach">
+                    <p class="label">Nalinac Beach</p>
+                </div>
+                <div class="spots" onclick="openPopup('media/beachpop3.jpg', 'Pebble Beach', 'Known for its unique pebbles.', '₱800 - ₱2,000 (5-10 Pax)', ['media/beach3-1.jpg', 'media/beach3-2.jpg', 'media/beach3-3.jpg'])">
+                    <img src="media/beach3.jpg" alt="Pebble Beach">
+                    <p class="label">Pebble Beach</p>
+                </div>
+                <div class="spots" onclick="openPopup('media/beachpop4.jpg', 'Darigayos Beach', 'Crystal clear waters.', '₱1,200 - ₱2,800 (5-10 Pax)', ['media/beach4-1.jpg', 'media/beach4-2.jpg', 'media/beach4-3.jpg'])">
+                    <img src="media/beach4.jpg" alt="Darigayos Beach">
+                    <p class="label">Darigayos Beach</p>
+                </div>
+                <div class="spots" onclick="openPopup('media/beachpop5.jpg', 'Canaoay Beach', 'A relaxing getaway.', '₱900 - ₱2,200 (5-10 Pax)', ['media/beach5-1.jpg', 'media/beach5-2.jpg', 'media/beach5-3.jpg'])">
+                    <img src="media/beach5.jpg" alt="Canaoay Beach">
+                    <p class="label">Canaoay Beach</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="catalog-section">
+            <h2>NATURAL ATTRACTIONS</h2>
+        <div class="catalog-grid">
+            <div class="spots" onclick="openPopup('media/naturepop1.jpg', 'Tangadan Falls', 'A beautiful waterfall perfect for cliff diving and nature lovers.', '₱2,500 - ₱4,000 (5-10 Pax)', ['media/nature1-1.jpg', 'media/nature1-2.jpg', 'media/nature1-3.jpg'])">
+                <img src="media/nature1.jpg" alt="Tangadan Falls">
+                <p class="label">Tangadan Falls</p>
+            </div>
+            <div class="spots" onclick="openPopup('media/naturepop2.jpg', 'Immuki Island', 'A hidden gem with crystal-clear water and mangroves.','₱1,500 - ₱3,000 (5-10 Pax)', ['media/nature2-1.jpg', 'media/nature2-2.jpg', 'media/nature2-3.jpg'])">
+                <img src="media/nature2.jpg" alt="Immuki Island">
+                <p class="label">Immuki Island</p>
+            </div>
+            <div class="spots" onclick="openPopup('media/naturepop3.jpg', 'Man-Made Forest', 'A peaceful sanctuary with towering trees, great for scenic walks.','₱800 - ₱1,500 (5-10 Pax)', ['media/nature3-1.jpg', 'media/nature3-2.jpg', 'media/nature3-3.jpg'])">
+                <img src="media/nature3.jpg" alt="Man-Made Forest">
+                <p class="label">Man-Made Forest</p>
+            </div>
+            <div class="spots" onclick="openPopup('media/naturepop4.jpg', 'Intake River', 'A relaxing river surrounded by lush greenery, ideal for swimming.','₱1,000 - ₱2,500 (5-10 Pax)', ['media/nature4-1.jpg', 'media/nature4-2.jpg', 'media/nature4-3.jpg'])">
+                <img src="media/nature4.jpg" alt="Intake River">
+                <p class="label">Intake River</p>
+            </div>
+            <div class="spots" onclick="openPopup('media/naturepop5.jpg', 'Pugad Pugo Adventure', 'An adventure park featuring zip lines, pools, and wildlife.','₱3,000 - ₱6,000 (5-10 Pax)', ['media/nature5-1.jpg', 'media/nature5-2.jpg', 'media/nature5-3.jpg'])">
+                <img src="media/nature5.jpg" alt="Pugad Pugo Adventure">
+                <p class="label">Pugad Pugo Adventure</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="catalog-section">
+            <h2>CULTURAL AND HISTORICAL SITES</h2>
+            <div class="catalog-grid">
+                <div class="spots" onclick="openPopup('media/culturepop1.jpg', 'Ma-Cho Temple', 'A stunning Taoist temple dedicated to the sea goddess Mazu.','₱500 - ₱1,000 (5-10 Pax)', ['media/culture1-1.jpg', 'media/culture1-2.jpg', 'media/culture1-3.jpg'])">
+                    <img src="media/culture1.jpg" alt="Ma-Cho Temple">
+                    <p class="label">Ma-Cho Temple</p>
+                </div>
+                <div class="spots" onclick="openPopup('media/culturepop2.jpg', 'Pindangan Ruins', 'The remnants of a Spanish-era church, rich in history and mystery.','₱500 - ₱1,500 (5-10 Pax)', ['media/culture2-1.jpg', 'media/culture2-2.jpg', 'media/culture2-3.jpg'])">
+                    <img src="media/culture2.jpg" alt="Pindangan Ruins">
+                    <p class="label">Pindangan Ruins</p>
+                </div>
+                <div class="spots" onclick="openPopup('media/culturepop3.jpg', 'Baluarte Watch Tower', 'A Spanish-era watchtower used to guard against pirate invasions.','₱500 - ₱1,000 (5-10 Pax)', ['media/culturepop3.jpg', 'media/culture3-2.jpg', 'media/culture3-3.jpg'])">
+                    <img src="media/culture3.jpg" alt="Baluarte Watch Tower">
+                    <p class="label">Baluarte Watch Tower</p>
+                </div>
+                <div class="spots" onclick="openPopup('media/culturepop4.jpg', 'San Juan Church', 'An iconic church known for its beautiful architecture and rich heritage.','₱300 - ₱500 (5-10 Pax)', ['media/culture4-1.jpg', 'media/culture4-2.jpg', 'media/culture4-3.jpg'])">
+                    <img src="media/culture4.jpg" alt="San Juan Church">
+                    <p class="label">San Juan Church</p>
+                </div>
+                <div class="spots" onclick="openPopup('media/culturepop5.jpg', 'Bacsil Ridge', 'A historical site marking an important battle during WWII.', '₱800 - ₱1,500 (5-10 Pax)', ['media/culture5-1.jpg', 'media/culture5-2.jpg', 'media/culture5-3.jpg'])">
+                    <img src="media/culture5.jpg" alt="Bacsil Ridge">
+                    <p class="label">Bacsil Ridge</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="catalog-section">
+            <h2>HOTELS AND ACCOMMODATIONS</h2>
+                <div class="catalog-grid">
+                    <div class="spots" onclick="openPopup('media/hotelpop1.jpg', 'Thunderbird Resort', 'A luxurious Santorini-inspired resort with world-class amenities.', '₱12,000 - ₱25,000 per night (5-10 Pax)', ['media/hotel1-1.jpg', 'media/hotel1-2.jpg', 'media/hotel1-3.jpg'])">
+                        <img src="media/hotel1.jpg" alt="Thunderbird Resort">
+                        <p class="label">Thunderbird Resort</p>
+                    </div>
+                    <div class="spots" onclick="openPopup('media/hotelpop2.jpg', 'Aureo La Union', 'A beachfront paradise offering elegant accommodations and fine dining.', '₱8,000 - ₱15,000 per night (5-10 Pax)', ['media/hotel2-1.jpg', 'media/hotel2-2.jpg', 'media/hotel2-3.jpg'])">
+                        <img src="media/hotel2.jpg" alt="Aureo La Union">
+                        <p class="label">Aureo La Union</p>
+                    </div>
+                    <div class="spots" onclick="openPopup('media/hotelpop3.jpg', 'Awesome Hotel', 'A modern hotel with stunning ocean views and top-tier service.', '₱6,000 - ₱12,000 per night (5-10 Pax)', ['media/hotel3-1.jpg', 'media/hotel3-2.jpg', 'media/hotel3-3.jpg'])">
+                        <img src="media/hotel3.jpg" alt="Awesome Hotel">
+                        <p class="label">Awesome Hotel</p>
+                    </div>
+                    <div class="spots" onclick="openPopup('media/hotelpop4.jpg', 'Vessel Hostel', 'A cozy and stylish hostel perfect for backpackers and digital nomads.', '₱3,000 - ₱6,000 (5-10 Pax)', ['media/hotel4-1.jpg', 'media/hotel4-2.jpg', 'media/hotel4-3.jpg'])">
+                        <img src="media/hotel4.jpg" alt="Vessel Hostel">
+                        <p class="label">Vessel Hostel</p>
+                    </div>
+                    <div class="spots" onclick="openPopup('media/hotelpop5.jpg', 'The Escape', 'A serene getaway with comfortable accommodations and nature views.', '₱4,000 - ₱8,000 (5-10 Pax)', ['media/hotel5-1.jpg.jpg', 'media/hotel5-2.jpg.jpg', 'media/hotel5-3.jpg.jpg'])">
+                        <img src="media/hotel5.jpg" alt="The Escape">
+                        <p class="label">The Escape</p>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- Pop-Up Modal -->
+    <div class="popup-container" id="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <div class="popup-details">
+                <div class="popup-image">
+                    <img id="popup-main-img" src="" alt="Popup Image">
+                    <div class="small-img-group">
+                        <img class="small-img" id="thumb1" onclick="changeMainImage(this)" src="" alt="Thumbnail 1">
+                        <img class="small-img" id="thumb2" onclick="changeMainImage(this)" src="" alt="Thumbnail 2">
+                        <img class="small-img" id="thumb3" onclick="changeMainImage(this)" src="" alt="Thumbnail 3">
+                    </div>
+                </div>
+                <div class="popup-info">
+                    <h2 id="popup-title"></h2>
+                    <p id="popup-description"></p>
+                    <h4 id="popup-price"></h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+        <footer class="section-p1">
+            <div class="col">
+                <img class="logo1" src="media/logo.png" class="logo">
+                <h3>Contact</h3>
+                <p><strong>Address:</strong> Luna, La Union, Philippines</p>
+                <p><strong>Phone:</strong> 0912345678</p>
+                <p><strong>Hours:</strong> Mon-Fri (7AM to 6PM) </p>
+                <div class="follow">
+                    <h3>Follow Us</h3>
+                    <div class="icon">
+                        <i class="fab fa-facebook-f"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-pinterest-p"></i>
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <h3>About</h3>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div class="col">
+                <h3>My Account</h3>
+                <a href="inbox.html">View Inbox</a>
+                <a href="#">Log Out</a>
+            </div>
+        
+
+            <div class="copyright">
+                    <p>© 2025 TravELYU. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Toggle user menu
+        document.getElementById("userIcon").addEventListener("click", function() {
+            document.getElementById("userDropdown").classList.toggle("show");
+        });
+
+        document.addEventListener("click", function(event) {
+            if (!event.target.closest(".user-menu")) {
+                document.getElementById("userDropdown").classList.remove("show");
+            }
+        });
+
+
+                //inbox
+        document.addEventListener("DOMContentLoaded", function () {
+            const inboxPopup = document.getElementById("inboxPopup");
+            const inboxOverlay = document.getElementById("inboxOverlay");
+
+            // Open Inbox Popup
+            document.querySelector("#userDropdown a[href='inbox.html']").addEventListener("click", function (event) {
+                event.preventDefault();
+                openInbox();
+            });
+
+            // Close Inbox when clicking outside
+            inboxOverlay.addEventListener("click", closeInbox);
+        });
+
+        function openInbox() {
+            document.getElementById("inboxPopup").style.display = "block";
+            document.getElementById("inboxOverlay").style.display = "block";
+        }
+
+        function closeInbox() {
+            document.getElementById("inboxPopup").style.display = "none";
+            document.getElementById("inboxOverlay").style.display = "none";
+        }
+
+
+        // Open Pop-Up
+        function openPopup(mainImg, title, description, price, thumbnails) {
+            document.getElementById("popup-main-img").src = mainImg;
+            document.getElementById("popup-title").innerText = title;
+            document.getElementById("popup-description").innerText = description;
+            document.getElementById("popup-price").innerText = price;
+            document.getElementById("thumb1").src = thumbnails[0];
+            document.getElementById("thumb2").src = thumbnails[1];
+            document.getElementById("thumb3").src = thumbnails[2];
+            document.getElementById("popup").style.display = "flex";
+        }
+
+        // Close Pop-Up
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+
+        // Change Main Image
+        function changeMainImage(smallImg) {
+            document.getElementById("popup-main-img").src = smallImg.src;
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+        const userIcon = document.getElementById("userIcon");
+        const userDropdown = document.getElementById("userDropdown");
+
+        // Toggle dropdown on icon click
+        userIcon.addEventListener("click", function (event) {
+            event.preventDefault();
+            userDropdown.classList.toggle("active");
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener("click", function (event) {
+            if (!userIcon.contains(event.target) && !userDropdown.contains(event.target)) {
+                userDropdown.classList.remove("active");
+            }
+        });
+    });
+    </script>
+
+</body>
+</html>

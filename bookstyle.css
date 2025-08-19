@@ -1,0 +1,499 @@
+@import url('https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900;');
+
+* { 
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Spartan', sans-serif;
+}
+
+h1 {
+	font-size: 50px;
+	line-height: 64px;
+}
+
+h2 {
+	font-size: 46px;
+	line-height: 54px;
+	color: #222;
+}
+
+h4 {
+	font-size: 20px;
+	color: #222;
+}
+
+h6 {
+	font-weight: 700;
+	font-size: 12px;
+}
+
+p {
+	font-size: 16px;
+	color: #465b52;
+	margin: 15px 0 20px 0;
+}
+
+.section-p1 {
+	padding: 40px 80px;
+}
+
+
+
+
+
+
+body {
+	width: 100vw;
+}
+
+
+/* Header Start */
+
+.logo {
+	height: 40px;
+	width: 150px;
+}
+
+.logo1 {
+	height: 40px;
+	width: 150px;
+}
+
+#header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 20px 80px;
+	background-color: #1A1A2E;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+	z-index: 999;
+	position: sticky;
+	top: 0;
+	left: 0;
+}
+
+#navbar {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#navbar li {
+	list-style: none;
+	padding: 0 20px;
+	position: relative;
+}
+
+#navbar li a {
+	text-decoration: none;
+	font-size: 16px;
+	font-weight: 600;
+	color: white;
+	transition: 0.3s ease;
+}
+
+#navbar li a:hover,
+#navbar li a.active {
+	color: #088178;
+}
+
+#navbar li a.active::after,
+#navbar li a:hover::after {
+	content: "";
+	width: 30%;
+	height: 2px;
+	background-color: #088178;
+	position: absolute;
+	bottom: -4px;
+	left: 20px;
+}
+
+
+/* User Menu Dropdown */
+.user-menu {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown - Hidden by default */
+.user-menu .dropdown {
+    position: absolute;
+    top: 40px; /* Position below the icon */
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1A1A2E;
+    padding: 10px 0;
+    border-radius: 3px;
+    width: 120px;
+    display: none;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Dropdown links */
+.user-menu .dropdown a {
+    display: block;
+    padding: 8px 12px;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.5s;
+}
+
+.user-menu .dropdown a:hover {
+    background: #1A1A2E;
+}
+
+/* Show dropdown when active */
+.user-menu .dropdown.active {
+    display: block;
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+
+/* Inbox Pop-up */
+.inbox-popup {
+    display: none; /* Initially hidden */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 350px;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    z-index: 1000;
+}
+
+.inbox-content {
+    padding: 20px;
+}
+
+.inbox-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.close-btn {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.messages {
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px 0;
+}
+
+/* Overlay */
+.inbox-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.inbox-messages {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.message-box {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #007BFF;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.message-box h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.message-box p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.no-messages {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+}
+
+
+
+
+
+/* Catalog Banner */
+.catalog-banner {
+    position: relative;
+    width: 100%;
+    min-height: 60vh; /* Adjust height for a thinner banner */
+    overflow: hidden; /* Prevent extra spacing */
+}
+
+.catalog-banner img {
+    width: 100%;
+    height: 50vh;
+    object-fit: cover; /* Fills the area without white space */
+    display: block; /* Removes any default inline spacing */
+}
+
+/* Overlay for Title */
+.catalog-banner .overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 15px 30px;
+}
+
+.overlay h1 {
+    color: #16213E;
+    font-size: 80px;
+	line-height: 64px;
+    text-align: center;
+    margin: 0; /* Prevents extra space */
+}
+
+
+/* Footer */
+footer {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	background-color: #1A1A2E;
+}
+
+footer .col {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	margin-bottom: 20px;
+	color: #E94560;
+}
+
+
+footer .logo1 {
+	margin-bottom: 30px;
+}
+
+footer h3 {
+	font-size: 28px;
+	padding-bottom: 20px;
+	color: #E94560;
+}
+
+footer p {
+	font-size: 16px;
+	margin: 0 0 8px 0;
+	color: #F8F8F8;
+}
+
+footer a {
+	font-size: 16px;
+	text-decoration: none;
+	color: #F8F8F8;
+	margin-bottom: 10px;
+}
+
+footer .follow {
+	margin-top: 20px;
+}
+
+footer .follow i {
+	color: #F8F8F8;
+	padding-right: 4px;
+	cursor: pointer;
+}
+
+footer .follow i:hover,
+footer a:hover {
+	color: #088178;
+}
+
+footer .copyright {
+	width: 100%;
+	text-align: center;
+}
+
+
+
+/* Booking Container Layout */
+.booking-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Left Section: Step 1 & Step 2 */
+.left-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Right Section: Step 3-5 */
+.right-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Step Box Styling */
+.step {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Bigger Steps to Fit Content Properly */
+.step1, .step2 {
+    height: 490px; /* Increased height for better spacing */
+}
+
+.step3, .step4, .step5 {
+    height: 320px; /* Made taller to fit 5 options */
+}
+
+/* Increased Size of the Box Inside Steps */
+.box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    height: 100%; /* Make box take full height */
+}
+
+/* Step Headings */
+.step h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* Labels */
+label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    display: block;
+}
+
+/* Inputs & Select Dropdown */
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+}
+
+/* Checkbox Group Styling */
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Ensure Checkboxes Fit Well */
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Bigger Checkboxes */
+.options input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+}
+
+/* Total Cost Styling */
+h3 {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+button {
+    background: #1A1A2E;
+    color: #F8F8F8;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 200px; /* Set a fixed width for consistency */
+    margin: 10px auto; /* Add margin for spacing */
+    display: block;
+}
+
+button:hover {
+    background: #088178;
+}
+
+/* Confirmation Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}

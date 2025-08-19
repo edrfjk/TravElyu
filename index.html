@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravElyu</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    
+
+    <!-- Navigation Header -->
+<section id="header">
+    <a href="#"> <img src="media/logo.png" class="logo" alt=""> </a>
+
+    <div>
+        <ul id="navbar">
+            <li> <a class="active" href="index.html">Home</a></li>
+            <li> <a href="catalog.html">Catalog</a></li>
+            <li> <a href="book.html">Book</a></li>
+            <li> <a href="contactus.html">About Us</a></li>
+            
+            <!-- User Menu -->
+            <li class="user-menu">
+                <a href="#" id="userIcon"><i class="fad fa-user"></i></a>
+                <div class="dropdown" id="userDropdown">
+                    <a href="#" onclick="openInbox(); return false;">Inbox</a>
+                    <a href="logout.php">Log Out</a>
+                </div>
+            </li>
+        </ul>
+    </div>
+</section>
+
+    <!-- Inbox Pop-up -->
+    <div id="inboxOverlay" class="inbox-overlay"></div>
+
+    <div id="inboxPopup" class="inbox-popup">
+        <div id="inbox-content" class="inbox-content">
+            <div class="inbox-header">
+                <h3>Inbox</h3>
+                <span class="close-btn" onclick="closeInbox()">&times;</span>
+            </div>
+            <div class="messages">
+                <p><strong>TravELYU:</strong> No Messeges!</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- Her0 -->
+    <section id="hero">
+        <h1>Travel With Us!</h1>
+        <p>Plan, Customize, and Experience Elyu Like Never Before!</p>
+        <video autoplay muted loop id="background-vid">
+            <source src="media/home.mp4" type="video/mp4">
+        </video>
+        <button class="but" onclick="window.location.href='book.html';">Book Now!</button>
+    </section>
+
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Why Choose TravELYU?</h2>
+        <div class="feature-container">
+            <div class="feature">
+                <img src="media/f1.png" alt="Cost Savers">
+                <h3>Cost Savers</h3>
+                <p>Get the best travel deals for transport, food, and stays.</p>
+            </div>
+            <div class="feature">
+                <img src="media/f2.png" alt="Custom Travel">
+                <h3>Custom Travel Packages</h3>
+                <p>Personalize your itinerary with just a few clicks.</p>
+            </div>
+            <div class="feature">
+                <img src="media/f3.png" alt="Easy Booking">
+                <h3>Hassle-Free Booking</h3>
+                <p>Secure and quick online reservations anytime.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Featured places -->
+    <div class="slider">
+        <h2>Featured Places</h2>
+        <!-- list Items -->
+        <div class="list">
+            <div class="item active">
+                <img src="media/img1.jpg">
+                <div class="content">
+                    <p>ELYU's Top Spots</p>
+                    <h2>San Juan</h2>
+                    <h2>Beach</h2>
+                    <p>
+                        The most popular surfing spot in ELYU, known for its consistent waves and vibrant beach scene,
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="media/img2.jpg">
+                <div class="content">
+                    <p>ELYU's Top Spots</p>
+                    <h2>Poro Point</h2>
+                    <h2>Baywalk</h2>
+                    <p>
+                        A scenic costal promenade with stunning sunset views and a lighthouse.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="media/img3.webp">
+                <div class="content">
+                    <p>ELYU's Top Spots</p>
+                    <h2>Immuki</h2>
+                    <h2>Island</h2>
+                    <p>
+                        A beautiful island with natural lagoons and crystal-clear waters.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="media/img4.JPG">
+                <div class="content">
+                    <p>ELYU's Top Spots</p>
+                    <h2>Bahay na</h2>
+                    <h2>Bato</h2>
+                    <p>
+                        A famous stone house turned art museum showcasing local sculptures and artworks.
+                    </p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="media/img5.jpg">
+                <div class="content">
+                    <p>ELYU's Top Spots</p>
+                    <h2>Thunderbird Resort</h2>
+                    <p>
+                        A luxury Santorini-inspired resort with top-notch amenities.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- button arrows -->
+        <div class="arrows">
+            <button id="prev"><</button>
+            <button id="next">></button>
+        </div>
+        <!-- thumbnail -->
+        <div class="thumbnail">
+            <div class="item active">
+                <img src="media/img1.jpg">
+                <div class="content">
+                    San Juan Beach
+                </div>
+            </div>
+            <div class="item">
+                <img src="media/img2.jpg">
+                <div class="content">
+                    Poro Point
+                </div>
+            </div>
+            <div class="item">
+                <img src="media/img3.webp">
+                <div class="content">
+                    Immuki Island
+                </div>
+            </div>
+            <div class="item">
+                <img src="media/img4.JPG">
+                <div class="content">
+                    Bahay na Bato
+                </div>
+            </div>
+            <div class="item">
+                <img src="media/img5.jpg">
+                <div class="content">
+                    Thunderbird Resort
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    
+
+    <!-- footer -->
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo1" src="media/logo.png" class="logo">
+            <h3>Contact</h3>
+            <p><strong>Address:</strong> Luna, La Union, Philippines</p>
+            <p><strong>Phone:</strong> 0912345678</p>
+            <p><strong>Hours:</strong> Mon-Fri (7AM to 6PM) </p>
+            <div class="follow">
+                <h3>Follow Us</h3>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h3>About</h3>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="col">
+            <h3>My Account</h3>
+            <a href="inbox.html">View Inbox</a>
+            <a href="#">Log Out</a>
+        </div>
+    
+
+        <div class="copyright">
+                <p>© 2025 TravELYU. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
